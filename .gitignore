@@ -1,0 +1,18 @@
+# Dados do Atlas (CC BY-NC-ND, INPE): nunca versionar dados nem derivados
+labren_db_brazil_2017/
+*.db
+*.sqlite
+*.sqlite3
+reports/
+
+# Ambiente e artefatos de Python
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+
+# macOS
+.DS_Store

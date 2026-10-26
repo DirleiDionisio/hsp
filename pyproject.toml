@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hsp"
+version = "0.1.0"
+description = "Dimensionamento fotovoltaico com o Atlas Brasileiro de Energia Solar 2017 (LABREN/CCST/INPE)"
+readme = "README.md"
+requires-python = ">=3.13"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Dirlei Dionísio" }]
+classifiers = [
+    "Programming Language :: Python :: 3.13",
+    "Natural Language :: Portuguese (Brazilian)",
+    "Topic :: Scientific/Engineering :: Physics",
+]
+dependencies = [
+    "pvlib>=0.16.1,<0.17",
+    "numpy>=2.5,<3",
+    "pandas>=3.1,<4",
+    "scipy>=1.18,<2",
+]
+
+[project.scripts]
+hsp = "hsp.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+filterwarnings = [
+    "ignore:DatetimeIndex.dayofyear is deprecated:Warning:pvlib",
+]
