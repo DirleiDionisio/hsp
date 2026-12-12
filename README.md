@@ -256,8 +256,9 @@ claro: isso produziria 30 dias idênticos e levemente nublados, e a transposiç�
 - **A. Grade temporal.** Ano de referência de 365 dias; dias solares locais (24 h centradas no
   meio-dia solar verdadeiro); passos de 15 min; posição solar pelo SPA (Reda e Andreas, 2004)
   via pvlib.
-- **B. Extraterrestre.** Total diário extraterrestre horizontal e índice de claridade mensal K̄T = H_m
-  (GHI do Atlas) ÷ média mensal do extraterrestre.
+- **B. Extraterrestre.** Total diário extraterrestre horizontal, com a irradiância extraterrestre de
+  Spencer (1971, via pvlib), e índice de claridade mensal K̄T = H_m (GHI do Atlas) ÷ média mensal do
+  extraterrestre.
 - **C. Distribuição do kt diário.** Distribuição de Bendt, Collares-Pereira e Rabl (1981), com o kt
   máximo de Hollands e Huget (1983, Eq. B3), resolvida para que a média seja exatamente K̄T; 10
   classes equiprováveis, cada uma com a média condicional de kt na sua faixa. O total diário de
@@ -397,6 +398,8 @@ Referências dos métodos:
   hourly, daily and monthly-average global radiation. *Solar Energy* 28(4), 293-302.
 - Hay, J. E.; Davies, J. A. (1980). Calculations of the solar radiation incident on an inclined
   surface. *Proc. First Canadian Solar Radiation Data Workshop*, 59.
+- Spencer, J. W. (1971). Fourier series representation of the position of the sun. *Search* 2(5),
+  172.
 - Reda, I.; Andreas, A. (2004). Solar position algorithm for solar radiation applications. *Solar
   Energy* 76(5), 577-589.
 - Anderson, K. S. et al. (2023). pvlib python: 2023 project update. *Journal of Open Source

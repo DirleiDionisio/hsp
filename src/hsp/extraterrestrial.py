@@ -18,7 +18,9 @@ def monthly_mean_h0(lat_deg: np.ndarray) -> np.ndarray:
         ωs = arccos(−tan φ tan δ)
 
     E0 vem de `pvlib.irradiance.get_extra_radiation` (Spencer, constante solar
-    1366,1 W/m²) e δ de `pvlib.solarposition.declination_spencer71`. É um cálculo
+    1366,1 W/m²) e δ de `pvlib.solarposition.declination_spencer71`, ambos de
+    Spencer, J. W. (1971), "Fourier series representation of the position of
+    the sun", Search 2(5), 172. É um cálculo
     de triagem para o relatório de importação; o modelo do gate 3 integra a série
     de 15 min com o SPA.
     """
